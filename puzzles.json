@@ -1,41 +1,41 @@
 [
     {
         "tokens": [
-            "Sun",
-            "Earth",
-            "Umbra",
-            "Comet",
-            "Moon"
-        ],
-        "answer_index": 3,
-        "category": "Elements of Eclipses",
-        "explanation": "The Sun, Moon, Earth, and Umbra are all fundamental components or direct phenomena involved in the occurrence of either a solar or lunar eclipse. A Comet is a celestial body but plays no direct role in the mechanics or viewing of an eclipse.",
-        "completed": false
-    },
-    {
-        "tokens": [
-            "Printing Press",
-            "Compass",
-            "Gunpowder",
-            "Steam Engine",
-            "Papermaking"
-        ],
-        "answer_index": 3,
-        "category": "The Four Great Inventions of Ancient China",
-        "explanation": "Gunpowder, papermaking, the compass, and printing (specifically movable type) are traditionally known as the \"Four Great Inventions\" of Ancient China. The steam engine was a pivotal invention of the Industrial Revolution, primarily developed in the West.",
-        "completed": false
-    },
-    {
-        "tokens": [
-            "Solo",
-            "Octave",
-            "Quartet",
-            "Duo",
-            "Trio"
+            "Stirrup",
+            "Cochlea",
+            "Anvil",
+            "Hammer",
+            "Malleus"
         ],
         "answer_index": 1,
-        "category": "Musical Ensemble Sizes",
-        "explanation": "Quartet, Trio, Duo, and Solo all refer to musical groups defined by the number of performers (4, 3, 2, and 1 respectively). An Octave refers to a musical interval of eight notes, not a group of performers.",
+        "category": "Bones of the Middle Ear",
+        "explanation": "Anvil (incus), Stirrup (stapes), and Hammer (malleus) are the common names for the three ossicles, or small bones, found in the middle ear. Malleus is another name for the hammer. The Cochlea, while part of the ear, is located in the inner ear and is not one of the middle ear bones.",
+        "completed": false
+    },
+    {
+        "tokens": [
+            "Compass",
+            "Papermaking",
+            "Printing",
+            "Gunpowder",
+            "Telescope"
+        ],
+        "answer_index": 4,
+        "category": "Four Great Inventions of Ancient China",
+        "explanation": "Gunpowder, Papermaking, Compass, and Printing are traditionally considered the Four Great Inventions of Ancient China. The Telescope was invented in the Netherlands in the early 17th century.",
+        "completed": false
+    },
+    {
+        "tokens": [
+            "Sadness",
+            "Anger",
+            "Joy",
+            "Cry",
+            "Fear"
+        ],
+        "answer_index": 3,
+        "category": "Emotional States vs. Actions",
+        "explanation": "Joy, Sadness, Anger, and Fear are all fundamental human emotions. 'Cry' is an action or a physical manifestation often associated with strong emotions, but it is not an emotion itself.",
         "completed": false
     }
 ]
