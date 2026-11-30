@@ -1,41 +1,41 @@
 [
     {
         "tokens": [
-            "Stirrup",
-            "Cochlea",
-            "Anvil",
-            "Hammer",
-            "Malleus"
+            "Metronome",
+            "Stopwatch",
+            "Thermometer",
+            "Sundial",
+            "Hourglass"
         ],
-        "answer_index": 1,
-        "category": "Bones of the Middle Ear",
-        "explanation": "Anvil (incus), Stirrup (stapes), and Hammer (malleus) are the common names for the three ossicles, or small bones, found in the middle ear. Malleus is another name for the hammer. The Cochlea, while part of the ear, is located in the inner ear and is not one of the middle ear bones.",
+        "answer_index": 2,
+        "category": "Time Measurement Devices",
+        "explanation": "Hourglass, Sundial, Metronome, and Stopwatch are all instruments designed to measure or keep track of time. A Thermometer measures temperature.",
         "completed": false
     },
     {
         "tokens": [
-            "Compass",
-            "Papermaking",
-            "Printing",
-            "Gunpowder",
-            "Telescope"
+            "Hieroglyphs",
+            "Linear B",
+            "Braille",
+            "Cuneiform",
+            "Runes"
         ],
-        "answer_index": 4,
-        "category": "Four Great Inventions of Ancient China",
-        "explanation": "Gunpowder, Papermaking, Compass, and Printing are traditionally considered the Four Great Inventions of Ancient China. The Telescope was invented in the Netherlands in the early 17th century.",
+        "answer_index": 2,
+        "category": "Historical Writing Systems",
+        "explanation": "Hieroglyphs, Cuneiform, Runes, and Linear B are all ancient, visually-based writing systems. Braille is a modern tactile writing system designed for the visually impaired.",
         "completed": false
     },
     {
         "tokens": [
-            "Sadness",
-            "Anger",
-            "Joy",
-            "Cry",
-            "Fear"
+            "Inch",
+            "Foot",
+            "Mile",
+            "Pound",
+            "Yard"
         ],
         "answer_index": 3,
-        "category": "Emotional States vs. Actions",
-        "explanation": "Joy, Sadness, Anger, and Fear are all fundamental human emotions. 'Cry' is an action or a physical manifestation often associated with strong emotions, but it is not an emotion itself.",
+        "category": "Common Imperial Units of Length",
+        "explanation": "Foot, Inch, Yard, and Mile are all common imperial units for measuring length. Pound is a unit of weight.",
         "completed": false
     }
 ]
