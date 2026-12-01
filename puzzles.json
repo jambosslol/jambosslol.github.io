@@ -1,41 +1,41 @@
 [
     {
         "tokens": [
-            "Metronome",
-            "Stopwatch",
-            "Thermometer",
-            "Sundial",
-            "Hourglass"
+            "Gold",
+            "Silver",
+            "Diamond",
+            "Iron",
+            "Copper"
         ],
         "answer_index": 2,
-        "category": "Time Measurement Devices",
-        "explanation": "Hourglass, Sundial, Metronome, and Stopwatch are all instruments designed to measure or keep track of time. A Thermometer measures temperature.",
+        "category": "Forgeable Elements",
+        "explanation": "Iron, Gold, Silver, and Copper are all metallic elements commonly melted down and forged or cast into various forms for practical or decorative purposes. Diamond is a crystalline allotrope of carbon, typically cut and polished as a gemstone, and is not shaped through melting and forging in the same manner.",
         "completed": false
     },
     {
         "tokens": [
-            "Hieroglyphs",
-            "Linear B",
-            "Braille",
-            "Cuneiform",
-            "Runes"
-        ],
-        "answer_index": 2,
-        "category": "Historical Writing Systems",
-        "explanation": "Hieroglyphs, Cuneiform, Runes, and Linear B are all ancient, visually-based writing systems. Braille is a modern tactile writing system designed for the visually impaired.",
-        "completed": false
-    },
-    {
-        "tokens": [
-            "Inch",
-            "Foot",
-            "Mile",
-            "Pound",
-            "Yard"
+            "Griffin",
+            "Chimera",
+            "Centaur",
+            "Cyclops",
+            "Sphinx"
         ],
         "answer_index": 3,
-        "category": "Common Imperial Units of Length",
-        "explanation": "Foot, Inch, Yard, and Mile are all common imperial units for measuring length. Pound is a unit of weight.",
+        "category": "Composite Mythological Creatures",
+        "explanation": "Centaur, Sphinx, Griffin, and Chimera are mythological beings composed of features from two or more distinct animal species, while a Cyclops is a giant humanoid with a single eye, not a multi-species composite.",
+        "completed": false
+    },
+    {
+        "tokens": [
+            "Promise",
+            "Heart",
+            "Glass",
+            "Record",
+            "Silence"
+        ],
+        "answer_index": 2,
+        "category": "Metaphorically Breakable Concepts",
+        "explanation": "Silence, Record, Promise, and Heart can all be 'broken' in a metaphorical sense (e.g., break the silence, break a record, break a promise, break a heart). Glass is typically broken literally.",
         "completed": false
     }
 ]
