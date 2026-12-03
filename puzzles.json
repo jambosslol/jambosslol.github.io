@@ -1,41 +1,41 @@
 [
     {
         "tokens": [
-            "Gold",
-            "Silver",
-            "Diamond",
-            "Iron",
-            "Copper"
+            "Stethoscope",
+            "Kaleidoscope",
+            "Telescope",
+            "Periscope",
+            "Microscope"
         ],
-        "answer_index": 2,
-        "category": "Forgeable Elements",
-        "explanation": "Iron, Gold, Silver, and Copper are all metallic elements commonly melted down and forged or cast into various forms for practical or decorative purposes. Diamond is a crystalline allotrope of carbon, typically cut and polished as a gemstone, and is not shaped through melting and forging in the same manner.",
+        "answer_index": 1,
+        "category": "Words ending with the Greek root for 'to look at' (skopein)",
+        "explanation": "Telescope, microscope, periscope, and stethoscope all derive their names from Greek roots related to viewing or examining. Kaleidoscope, while sounding similar and ending in '-scope', was actually coined by its inventor from Greek words meaning 'beautiful form to see', but it is an optical toy rather than an instrument used for scientific viewing, medical diagnosis, or navigation in the same functional class.",
         "completed": false
     },
     {
         "tokens": [
-            "Griffin",
-            "Chimera",
-            "Centaur",
-            "Cyclops",
-            "Sphinx"
+            "Printing",
+            "Gunpowder",
+            "Compass",
+            "Papermaking",
+            "Aqueduct"
         ],
-        "answer_index": 3,
-        "category": "Composite Mythological Creatures",
-        "explanation": "Centaur, Sphinx, Griffin, and Chimera are mythological beings composed of features from two or more distinct animal species, while a Cyclops is a giant humanoid with a single eye, not a multi-species composite.",
+        "answer_index": 4,
+        "category": "Four Great Inventions of Ancient China",
+        "explanation": "Gunpowder, papermaking, the compass, and printing are traditionally known as the Four Great Inventions of ancient China, making the aqueduct the odd one out.",
         "completed": false
     },
     {
         "tokens": [
-            "Promise",
-            "Heart",
-            "Glass",
-            "Record",
-            "Silence"
+            "Television",
+            "Laptop",
+            "Radio",
+            "ATM",
+            "Smartphone"
         ],
         "answer_index": 2,
-        "category": "Metaphorically Breakable Concepts",
-        "explanation": "Silence, Record, Promise, and Heart can all be 'broken' in a metaphorical sense (e.g., break the silence, break a record, break a promise, break a heart). Glass is typically broken literally.",
+        "category": "Things that feature a visual screen",
+        "explanation": "Laptop, Smartphone, Television, and ATM all feature electronic display screens for visual output, whereas a Radio relies strictly on audio.",
         "completed": false
     }
 ]
