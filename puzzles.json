@@ -1,41 +1,41 @@
 [
     {
         "tokens": [
-            "Stethoscope",
-            "Kaleidoscope",
-            "Telescope",
-            "Periscope",
-            "Microscope"
+            "Scarf",
+            "Towel",
+            "Bucket",
+            "Sunscreen",
+            "Umbrella"
         ],
-        "answer_index": 1,
-        "category": "Words ending with the Greek root for 'to look at' (skopein)",
-        "explanation": "Telescope, microscope, periscope, and stethoscope all derive their names from Greek roots related to viewing or examining. Kaleidoscope, while sounding similar and ending in '-scope', was actually coined by its inventor from Greek words meaning 'beautiful form to see', but it is an optical toy rather than an instrument used for scientific viewing, medical diagnosis, or navigation in the same functional class.",
+        "answer_index": 0,
+        "category": "Items for a beach trip",
+        "explanation": "Sunscreen, towel, umbrella, and bucket are all common items you might bring to the beach, whereas a scarf is a winter accessory used for cold weather.",
         "completed": false
     },
     {
         "tokens": [
+            "Papermaking",
             "Printing",
             "Gunpowder",
-            "Compass",
-            "Papermaking",
-            "Aqueduct"
+            "Aqueduct",
+            "Compass"
         ],
-        "answer_index": 4,
+        "answer_index": 3,
         "category": "Four Great Inventions of Ancient China",
-        "explanation": "Gunpowder, papermaking, the compass, and printing are traditionally known as the Four Great Inventions of ancient China, making the aqueduct the odd one out.",
+        "explanation": "Gunpowder, papermaking, the compass, and printing are universally recognized as the Four Great Inventions of ancient China. An aqueduct is an ancient Roman engineering structure, making it the odd one out.",
         "completed": false
     },
     {
         "tokens": [
-            "Television",
-            "Laptop",
             "Radio",
             "ATM",
-            "Smartphone"
+            "Smartphone",
+            "Laptop",
+            "Television"
         ],
-        "answer_index": 2,
-        "category": "Things that feature a visual screen",
-        "explanation": "Laptop, Smartphone, Television, and ATM all feature electronic display screens for visual output, whereas a Radio relies strictly on audio.",
+        "answer_index": 0,
+        "category": "Things that have a screen",
+        "explanation": "Laptop, Smartphone, Television, and ATM all feature electronic visual display screens as part of their primary interface, whereas a Radio relies entirely on audio output.",
         "completed": false
     }
 ]
