@@ -1,41 +1,41 @@
 [
     {
         "tokens": [
-            "Sunscreen",
-            "Bucket",
-            "Towel",
-            "Umbrella",
-            "Scarf"
+            "Garden hose",
+            "Pruning shears",
+            "Trowel",
+            "Whisk",
+            "Watering can"
         ],
-        "answer_index": 4,
-        "category": "Items for a beach trip",
-        "explanation": "Sunscreen, towel, umbrella, and bucket are all typical items you would bring to the beach, whereas a scarf is winter clothing.",
+        "answer_index": 3,
+        "category": "Gardening tools",
+        "explanation": "A trowel, watering can, pruning shears, and garden hose are all common items used for gardening. A whisk is a kitchen utensil used for beating ingredients and does not belong.",
         "completed": false
     },
     {
         "tokens": [
+            "Aqueduct",
             "Papermaking",
             "Printing",
             "Compass",
-            "Gunpowder",
-            "Aqueduct"
+            "Gunpowder"
         ],
-        "answer_index": 4,
+        "answer_index": 0,
         "category": "The Four Great Inventions of Ancient China",
-        "explanation": "Gunpowder, papermaking, the compass, and printing are historically known as the Four Great Inventions of ancient China. An aqueduct is an ancient engineering structure primarily associated with the Roman Empire, making it the odd one out.",
+        "explanation": "Gunpowder, papermaking, the compass, and printing are historically known as the Four Great Inventions of Ancient China. An aqueduct is an ancient Roman engineering feat, making it the odd one out.",
         "completed": false
     },
     {
         "tokens": [
             "Laptop",
+            "Television",
             "Radio",
             "Smartphone",
-            "Television",
             "ATM"
         ],
-        "answer_index": 1,
-        "category": "Things that feature a screen",
-        "explanation": "Laptop, Smartphone, Television, and ATM all have a visual screen. Radio relies solely on audio and does not have a screen.",
+        "answer_index": 2,
+        "category": "Things that have screens",
+        "explanation": "Laptops, smartphones, televisions, and ATMs all feature a visual screen for user interaction, whereas a radio relies purely on audio output.",
         "completed": false
     }
 ]
