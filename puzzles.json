@@ -1,41 +1,41 @@
 [
     {
         "tokens": [
-            "Garden hose",
-            "Pruning shears",
-            "Trowel",
-            "Whisk",
-            "Watering can"
-        ],
-        "answer_index": 3,
-        "category": "Gardening tools",
-        "explanation": "A trowel, watering can, pruning shears, and garden hose are all common items used for gardening. A whisk is a kitchen utensil used for beating ingredients and does not belong.",
-        "completed": false
-    },
-    {
-        "tokens": [
-            "Aqueduct",
-            "Papermaking",
-            "Printing",
-            "Compass",
-            "Gunpowder"
+            "Scarf",
+            "Bucket",
+            "Towel",
+            "Umbrella",
+            "Sunscreen"
         ],
         "answer_index": 0,
-        "category": "The Four Great Inventions of Ancient China",
-        "explanation": "Gunpowder, papermaking, the compass, and printing are historically known as the Four Great Inventions of Ancient China. An aqueduct is an ancient Roman engineering feat, making it the odd one out.",
+        "category": "Items for a beach trip",
+        "explanation": "Sunscreen, towel, umbrella, and bucket are all typical items you would pack for a day at the beach, whereas a scarf is a winter accessory meant for cold weather.",
         "completed": false
     },
     {
         "tokens": [
-            "Laptop",
-            "Television",
-            "Radio",
+            "Compass",
+            "Printing",
+            "Papermaking",
+            "Aqueduct",
+            "Gunpowder"
+        ],
+        "answer_index": 3,
+        "category": "The Four Great Inventions of Ancient China",
+        "explanation": "Gunpowder, papermaking, the compass, and printing are historically known as the Four Great Inventions of Ancient China. An aqueduct is an ancient engineering structure primarily associated with the Roman Empire, making it the odd one out.",
+        "completed": false
+    },
+    {
+        "tokens": [
             "Smartphone",
-            "ATM"
+            "ATM",
+            "Radio",
+            "Laptop",
+            "Television"
         ],
         "answer_index": 2,
         "category": "Things that have screens",
-        "explanation": "Laptops, smartphones, televisions, and ATMs all feature a visual screen for user interaction, whereas a radio relies purely on audio output.",
+        "explanation": "Radio is the odd one out because it relies purely on audio and does not feature a screen, whereas laptops, smartphones, televisions, and ATMs all include electronic display screens.",
         "completed": false
     }
 ]
