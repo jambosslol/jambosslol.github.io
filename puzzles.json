@@ -1,41 +1,41 @@
 [
     {
         "tokens": [
-            "Sunscreen",
             "Umbrella",
+            "Bucket",
             "Towel",
-            "Scarf",
-            "Bucket"
+            "Sunscreen",
+            "Scarf"
         ],
-        "answer_index": 3,
+        "answer_index": 4,
         "category": "Items for a beach trip",
-        "explanation": "Sunscreen, towel, umbrella, and bucket are all common items you would pack for a day at the beach, whereas a scarf is a winter accessory.",
+        "explanation": "Sunscreen, towel, umbrella, and bucket are all common items you would pack for a day at the beach, whereas a scarf is winter wear.",
         "completed": false
     },
     {
         "tokens": [
+            "Compass",
+            "Papermaking",
             "Gunpowder",
             "Aqueduct",
-            "Papermaking",
-            "Compass",
             "Printing"
         ],
-        "answer_index": 1,
+        "answer_index": 3,
         "category": "The Four Great Inventions of Ancient China",
-        "explanation": "Gunpowder, papermaking, the compass, and printing are historically known as the Four Great Inventions of Ancient China. An aqueduct is an ancient engineering structure primarily associated with the Roman Empire, making it the odd one out.",
+        "explanation": "Gunpowder, Compass, Papermaking, and Printing are historically known as the Four Great Inventions of Ancient China. An aqueduct is an ancient Roman engineering structure used for conveying water, making it the odd one out.",
         "completed": false
     },
     {
         "tokens": [
             "Smartphone",
-            "Television",
             "Laptop",
             "Radio",
-            "ATM"
+            "ATM",
+            "Television"
         ],
-        "answer_index": 3,
-        "category": "Things that have a screen",
-        "explanation": "Laptop, smartphone, television, and ATM all feature a visual screen for interacting or displaying information, whereas a radio operates strictly through audio.",
+        "answer_index": 2,
+        "category": "Things that have screens",
+        "explanation": "Laptop, Smartphone, Television, and ATM all feature a digital screen as a primary component, whereas a Radio relies entirely on audio output without a screen.",
         "completed": false
     }
 ]
