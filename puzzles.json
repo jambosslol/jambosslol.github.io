@@ -1,41 +1,41 @@
 [
     {
         "tokens": [
-            "Towel",
-            "Sunscreen",
-            "Umbrella",
-            "Bucket",
-            "Scarf"
+            "Smartphone",
+            "Radio",
+            "Television",
+            "Laptop",
+            "ATM"
         ],
-        "answer_index": 4,
-        "category": "Items for a beach trip",
-        "explanation": "Sunscreen, towel, umbrella, and bucket are all common items you would pack for a day at the beach, whereas a scarf is a winter accessory.",
+        "answer_index": 1,
+        "category": "Things that typically feature a visual display screen",
+        "explanation": "A radio is primarily an audio device and does not have a visual screen like televisions, laptops, smartphones, and modern ATMs.",
         "completed": false
     },
     {
         "tokens": [
+            "Aqueduct",
             "Compass",
             "Printing",
             "Gunpowder",
-            "Papermaking",
-            "Aqueduct"
+            "Papermaking"
         ],
-        "answer_index": 4,
+        "answer_index": 0,
         "category": "The Four Great Inventions of Ancient China",
         "explanation": "Gunpowder, papermaking, the compass, and printing are historically known as the Four Great Inventions of ancient China. An aqueduct is an ancient Roman engineering marvel, not one of the Chinese four.",
         "completed": false
     },
     {
         "tokens": [
-            "Laptop",
+            "Radio",
             "Smartphone",
+            "Laptop",
             "Television",
-            "ATM",
-            "Radio"
+            "ATM"
         ],
-        "answer_index": 4,
-        "category": "Things that feature a visual screen",
-        "explanation": "Laptop, Smartphone, Television, and ATM all feature electronic display screens for visual output, whereas a Radio relies strictly on audio.",
+        "answer_index": 0,
+        "category": "Things that have screens",
+        "explanation": "Laptop, Smartphone, Television, and ATM all feature electronic display screens for visual output, whereas a Radio relies entirely on audio.",
         "completed": false
     }
 ]
