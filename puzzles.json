@@ -1,24 +1,24 @@
 [
     {
         "tokens": [
-            "Bucket",
             "Sunscreen",
-            "Scarf",
             "Umbrella",
-            "Towel"
+            "Towel",
+            "Scarf",
+            "Bucket"
         ],
-        "answer_index": 2,
+        "answer_index": 3,
         "category": "Items for a beach trip",
-        "explanation": "Sunscreen, towel, umbrella, and bucket are all common items you might bring to the beach, whereas a scarf is typically worn for cold weather.",
+        "explanation": "Sunscreen, towel, umbrella, and bucket are all common items you might bring to the beach, whereas a scarf is winter apparel meant for cold weather.",
         "completed": false
     },
     {
         "tokens": [
             "Aqueduct",
-            "Gunpowder",
-            "Printing",
             "Compass",
-            "Papermaking"
+            "Papermaking",
+            "Printing",
+            "Gunpowder"
         ],
         "answer_index": 0,
         "category": "The Four Great Inventions of Ancient China",
@@ -27,15 +27,15 @@
     },
     {
         "tokens": [
-            "Radio",
-            "Smartphone",
-            "ATM",
+            "Television",
             "Laptop",
-            "Television"
+            "ATM",
+            "Smartphone",
+            "Radio"
         ],
-        "answer_index": 0,
-        "category": "Things that feature a visual screen",
-        "explanation": "Laptop, Smartphone, Television, and ATM all feature a digital display screen as a core component of their interface. A radio relies solely on audio and does not have a visual screen.",
+        "answer_index": 4,
+        "category": "Things that feature an electronic visual display screen",
+        "explanation": "Laptops, smartphones, televisions, and ATMs all include an electronic screen to display information or interfaces. A radio relies purely on audio output and does not feature a visual display screen.",
         "completed": false
     }
 ]
