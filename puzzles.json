@@ -1,41 +1,41 @@
 [
     {
         "tokens": [
+            "Bucket",
             "Sunscreen",
             "Scarf",
             "Umbrella",
-            "Towel",
-            "Bucket"
+            "Towel"
         ],
-        "answer_index": 1,
+        "answer_index": 2,
         "category": "Items for a beach trip",
-        "explanation": "Sunscreen, towel, umbrella, and bucket are all common items you might bring to the beach, whereas a scarf is typically worn in cold weather.",
+        "explanation": "Sunscreen, towel, umbrella, and bucket are all common items you would pack for a day at the beach, whereas a scarf is winter clothing.",
         "completed": false
     },
     {
         "tokens": [
-            "Printing",
-            "Papermaking",
+            "Aqueduct",
             "Gunpowder",
             "Compass",
-            "Aqueduct"
+            "Papermaking",
+            "Printing"
         ],
-        "answer_index": 4,
+        "answer_index": 0,
         "category": "The Four Great Inventions of Ancient China",
-        "explanation": "Gunpowder, Papermaking, Compass, and Printing are historically recognized as the Four Great Inventions of ancient China. Aqueduct is an ancient Roman engineering marvel and does not belong to this group.",
+        "explanation": "Gunpowder, papermaking, the compass, and printing are historically known as the Four Great Inventions of ancient China. The aqueduct is an ancient engineering structure most famously associated with the Roman Empire.",
         "completed": false
     },
     {
         "tokens": [
             "Television",
-            "Radio",
             "Laptop",
-            "Smartphone",
-            "ATM"
+            "Radio",
+            "ATM",
+            "Smartphone"
         ],
-        "answer_index": 1,
-        "category": "Things that have a screen",
-        "explanation": "Laptop, Smartphone, Television, and ATM all feature a digital screen as part of their standard interface, whereas a Radio relies purely on audio output.",
+        "answer_index": 2,
+        "category": "Things that feature a visual screen",
+        "explanation": "Laptop, Smartphone, Television, and ATM all incorporate an electronic display screen as a core interface. Radio is an audio-only device and does not have a screen.",
         "completed": false
     }
 ]
