@@ -1,41 +1,41 @@
 [
     {
         "tokens": [
-            "Luggage Tag",
+            "Scarf",
             "Sunscreen",
-            "Passport",
-            "Boarding Pass",
-            "Snorkeling Mask"
-        ],
-        "answer_index": 4,
-        "category": "Items essential for air travel check-in and security",
-        "explanation": "Passport, Boarding Pass, Luggage Tag, and Sunscreen are all things you typically interact with at the airport check-in or security (though sunscreen is a toiletries item, wait, let's look at the intended set: Passport, Boarding Pass, Luggage Tag, and... let's refine: Snorkeling Mask is recreational, whereas the others are airport/flight logistics). Actually, Snorkeling Mask is definitely the odd one out because the first four are travel documentation and luggage identifiers.",
-        "completed": false
-    },
-    {
-        "tokens": [
-            "Aqueduct",
-            "Papermaking",
-            "Compass",
-            "Gunpowder",
-            "Printing"
+            "Towel",
+            "Bucket",
+            "Umbrella"
         ],
         "answer_index": 0,
-        "category": "The Four Great Inventions of Ancient China",
-        "explanation": "Gunpowder, Compass, Papermaking, and Printing are traditionally known as the Four Great Inventions of ancient China. Aqueduct is an ancient Roman engineering marvel and does not belong to this group.",
+        "category": "Items for a beach trip",
+        "explanation": "Sunscreen, towel, umbrella, and bucket are all common items you might bring to the beach, whereas a scarf is meant for cold weather.",
         "completed": false
     },
     {
         "tokens": [
-            "Radio",
+            "Printing",
+            "Aqueduct",
+            "Gunpowder",
+            "Papermaking",
+            "Compass"
+        ],
+        "answer_index": 1,
+        "category": "The Four Great Inventions of Ancient China",
+        "explanation": "Gunpowder, papermaking, the compass, and printing are historically known as the Four Great Inventions of ancient China. The aqueduct is an engineering structure most famously associated with the Roman Empire, making it the odd one out.",
+        "completed": false
+    },
+    {
+        "tokens": [
             "Smartphone",
             "ATM",
+            "Television",
             "Laptop",
-            "Television"
+            "Radio"
         ],
-        "answer_index": 0,
-        "category": "Things that have screens",
-        "explanation": "Laptop, smartphone, television, and ATM all feature electronic visual display screens as part of their standard interface, whereas a radio is strictly an audio device.",
+        "answer_index": 4,
+        "category": "Things that feature a visual display screen",
+        "explanation": "Laptop, Smartphone, Television, and ATM all incorporate an electronic screen for visual output, whereas a Radio relies entirely on audio.",
         "completed": false
     }
 ]
