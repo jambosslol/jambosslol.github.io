@@ -1,41 +1,41 @@
 [
     {
         "tokens": [
-            "Scarf",
-            "Sunscreen",
-            "Towel",
             "Bucket",
-            "Umbrella"
-        ],
-        "answer_index": 0,
-        "category": "Items for a beach trip",
-        "explanation": "Sunscreen, towel, umbrella, and bucket are all common items you might bring to the beach, whereas a scarf is meant for cold weather.",
-        "completed": false
-    },
-    {
-        "tokens": [
-            "Printing",
-            "Aqueduct",
-            "Gunpowder",
-            "Papermaking",
-            "Compass"
+            "Scarf",
+            "Towel",
+            "Umbrella",
+            "Sunscreen"
         ],
         "answer_index": 1,
-        "category": "The Four Great Inventions of Ancient China",
-        "explanation": "Gunpowder, papermaking, the compass, and printing are historically known as the Four Great Inventions of ancient China. The aqueduct is an engineering structure most famously associated with the Roman Empire, making it the odd one out.",
+        "category": "Items for a beach trip",
+        "explanation": "Sunscreen, towel, umbrella, and bucket are all common items you would pack for a day at the beach, whereas a scarf is a winter clothing accessory.",
         "completed": false
     },
     {
         "tokens": [
-            "Smartphone",
-            "ATM",
-            "Television",
-            "Laptop",
-            "Radio"
+            "Aqueduct",
+            "Compass",
+            "Gunpowder",
+            "Papermaking",
+            "Printing"
         ],
-        "answer_index": 4,
-        "category": "Things that feature a visual display screen",
-        "explanation": "Laptop, Smartphone, Television, and ATM all incorporate an electronic screen for visual output, whereas a Radio relies entirely on audio.",
+        "answer_index": 0,
+        "category": "The Four Great Inventions of Ancient China",
+        "explanation": "Gunpowder, papermaking, the compass, and printing are historically known as the Four Great Inventions of ancient China. An aqueduct is an ancient engineering structure most famously associated with the Roman Empire, making it the odd one out.",
+        "completed": false
+    },
+    {
+        "tokens": [
+            "Radio",
+            "Laptop",
+            "Television",
+            "ATM",
+            "Smartphone"
+        ],
+        "answer_index": 0,
+        "category": "Things that have screens",
+        "explanation": "Laptop, Smartphone, Television, and ATM all feature electronic display screens for visual output, whereas a Radio relies entirely on audio.",
         "completed": false
     }
 ]
