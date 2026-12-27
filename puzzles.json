@@ -2,40 +2,40 @@
     {
         "tokens": [
             "Bucket",
-            "Scarf",
             "Towel",
+            "Scarf",
             "Umbrella",
             "Sunscreen"
         ],
-        "answer_index": 1,
+        "answer_index": 2,
         "category": "Items for a beach trip",
-        "explanation": "Sunscreen, towel, umbrella, and bucket are all common items you would pack for a day at the beach, whereas a scarf is a winter clothing accessory.",
+        "explanation": "Sunscreen, towel, umbrella, and bucket are all common items you might bring to the beach, whereas a scarf is typically worn in cold weather.",
         "completed": false
     },
     {
         "tokens": [
-            "Aqueduct",
             "Compass",
-            "Gunpowder",
             "Papermaking",
+            "Aqueduct",
+            "Gunpowder",
             "Printing"
         ],
-        "answer_index": 0,
+        "answer_index": 2,
         "category": "The Four Great Inventions of Ancient China",
-        "explanation": "Gunpowder, papermaking, the compass, and printing are historically known as the Four Great Inventions of ancient China. An aqueduct is an ancient engineering structure most famously associated with the Roman Empire, making it the odd one out.",
+        "explanation": "Gunpowder, papermaking, the compass, and printing are historically known as the Four Great Inventions of ancient China. The aqueduct is an engineering structure most famously associated with the Roman Empire, making it the odd one out.",
         "completed": false
     },
     {
         "tokens": [
-            "Radio",
-            "Laptop",
-            "Television",
             "ATM",
-            "Smartphone"
+            "Television",
+            "Smartphone",
+            "Laptop",
+            "Radio"
         ],
-        "answer_index": 0,
-        "category": "Things that have screens",
-        "explanation": "Laptop, Smartphone, Television, and ATM all feature electronic display screens for visual output, whereas a Radio relies entirely on audio.",
+        "answer_index": 4,
+        "category": "Things that have electronic screens",
+        "explanation": "Laptops, smartphones, televisions, and ATMs all feature electronic screens for displaying visual information. A radio relies solely on audio and does not have a screen.",
         "completed": false
     }
 ]
