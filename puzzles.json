@@ -1,41 +1,41 @@
 [
     {
         "tokens": [
-            "Scarf",
-            "Bucket",
-            "Umbrella",
-            "Towel",
-            "Sunscreen"
+            "Boarding Pass",
+            "Passport",
+            "Toothbrush",
+            "Neck Pillow",
+            "Luggage Tag"
         ],
-        "answer_index": 0,
-        "category": "Items for a beach trip",
-        "explanation": "Sunscreen, Towel, Umbrella, and Bucket are all typical items you would bring to the beach, whereas a Scarf is meant for cold weather.",
+        "answer_index": 2,
+        "category": "Items typically required or kept accessible during airport check-in and security",
+        "explanation": "Passport, Boarding Pass, Neck Pillow, and Luggage Tag are classic travel items usually kept in hand or easily accessible during the airport processing and boarding stages, whereas a toothbrush is typically packed deep inside checked or carry-on luggage.",
         "completed": false
     },
     {
         "tokens": [
-            "Papermaking",
-            "Printing",
             "Aqueduct",
+            "Papermaking",
             "Gunpowder",
-            "Compass"
+            "Compass",
+            "Printing"
         ],
-        "answer_index": 2,
+        "answer_index": 0,
         "category": "The Four Great Inventions of Ancient China",
-        "explanation": "Gunpowder, papermaking, the compass, and printing are traditionally recognized as the Four Great Inventions of ancient China. The aqueduct is an ancient water supply structure famously associated with the Roman Empire, making it the odd one out.",
+        "explanation": "Gunpowder, papermaking, the compass, and printing are historically known as the Four Great Inventions of Ancient China. The aqueduct is an ancient engineering structure most famously associated with the Roman Empire, making it the odd one out.",
         "completed": false
     },
     {
         "tokens": [
             "Laptop",
-            "Television",
-            "Smartphone",
             "Radio",
-            "ATM"
+            "Television",
+            "ATM",
+            "Smartphone"
         ],
-        "answer_index": 3,
+        "answer_index": 1,
         "category": "Things that have screens",
-        "explanation": "Laptop, Smartphone, Television, and ATM all feature electronic visual display screens as a core part of their interface, whereas a Radio relies entirely on audio output.",
+        "explanation": "Radio is the odd one out because it relies entirely on audio and does not feature a visual screen like the other four devices.",
         "completed": false
     }
 ]
